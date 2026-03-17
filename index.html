@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办事项</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 我的待办清单</h1>
+        <div class="input-container">
+            <input type="text" id="task-input" placeholder="今天要做什么？">
+            <select id="priority-select">
+                <option value="medium">中优先级</option>
+                <option value="high">高优先级</option>
+                <option value="low">低优先级</option>
+            </select>
+            <button id="add-task">➕ 添加任务</button>
+        </div>
+        <ul id="task-list"></ul>
+        <div class="stats">
+            <span id="pending-count">未完成: 0</span>
+            <span id="completed-count">已完成: 0</span>
+            <div class="button-group">
+                <button id="clear-completed">清空已完成</button>
+                <button id="clear-all">全部清空</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
